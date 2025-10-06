@@ -59,7 +59,7 @@ a {
 }
 .container-fluid{
 
-background-image: url(v.png);
+background-image: url(images/v.png);
 background-size: cover;
 background-position: center;
 }
@@ -216,8 +216,8 @@ margin-top: 2px;
 
 }
 .alpha img{
-    width: 19giy0px;
-margin-right:250px;
+    width: 190px;
+margin-right:20px;
     
 }
 .reser {
@@ -574,17 +574,17 @@ width: 100%;
 
 }
 form button{
-grid-column: span 2px;
 background: #2c2c2c;
 color: white;
 cursor: pointer;
-margin: 10px;
+margin-left:
+transition 0.3s;
 }
 
 form button:hover {
-background: #000;
-margin-right: 100px;
-
+background: white;
+color:#000;
+font-weight: bold;
 }
 footer{
 text-align:center;
